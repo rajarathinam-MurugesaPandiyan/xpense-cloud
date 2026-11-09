@@ -1,5 +1,6 @@
 import fs from 'node:fs';
 import path from 'node:path';
+import process from 'node:process';
 
 const distDir = path.resolve('dist');
 
@@ -7,6 +8,8 @@ const requiredFiles = [
   '.nojekyll',
   '404.html',
   'index.html',
+  'robots.txt',
+  'sitemap.xml',
   'privacy-policy.html',
   'privacy-policy/index.html',
   'delete-account.html',
